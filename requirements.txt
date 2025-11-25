@@ -1,0 +1,7 @@
+python-dotenv
+langchain-community
+pypdf
+chonkie[semantic]
+sentence-transformers
+langchain-huggingface
+langchain-chroma
