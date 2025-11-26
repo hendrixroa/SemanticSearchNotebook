@@ -5,3 +5,4 @@ chonkie[semantic]
 sentence-transformers
 langchain-huggingface
 langchain-chroma
+chonkie[mongodb]
